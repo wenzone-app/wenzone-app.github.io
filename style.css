@@ -1,0 +1,20 @@
+:root { --bg: #FFF4EA; --ink: #3B2A22; --muted: #6B5547; --line: #E9CDB9; --link: #A8481C; --accent: #E8743F; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1F1813; --ink: #F6E9DE; --muted: #C9B4A5; --line: #55433A; --link: #F29A6B; --accent: #F29A6B; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.75 system-ui, "Noto Sans TC", "PingFang TC", sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding-bottom: 1rem; border-bottom: 2px solid var(--accent); }
+nav span { display: flex; gap: 1rem; }
+h1, .title { font-size: 1.75rem; line-height: 1.3; margin: 2rem 0 .25rem; }
+h3 { font-size: 1.2rem; line-height: 1.4; margin: 2.25rem 0 .5rem; }
+h4 { font-size: 1rem; margin: 1.25rem 0 .25rem; }
+p { margin: .5rem 0; }
+.date { color: var(--muted); font-size: .9rem; }
+.lead { font-size: 1.05rem; margin-top: 1.25rem; }
+ul { padding-left: 1.25rem; margin: .5rem 0; }
+li { margin: .4rem 0; }
+a { color: var(--link); overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 3.5rem 0 0; }
