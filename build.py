@@ -1,9 +1,9 @@
 """Builds the static pages. Run: python3 build.py"""
 from pathlib import Path
 
-ISSUES = "https://github.com/wenzone-app/wenzone-app.github.io/issues"
-CONTACT_ZH = f'<p>請到 <a href="{ISSUES}">GitHub 問題頁</a>留言。這裡的內容是公開的，請不要寫出個人資料。</p>'
-CONTACT_EN = f'<p>Open an issue on our <a href="{ISSUES}">GitHub issues page</a>. It is public, so please do not include personal data.</p>'
+EMAIL = "wenzone.ai@gmail.com"
+CONTACT_ZH = f'<p>請來信 <a href="mailto:{EMAIL}">{EMAIL}</a>。</p>'
+CONTACT_EN = f'<p>Email us at <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>'
 DATE_ZH, DATE_EN = "2026 年 12 月 20 日", "December 20, 2026"
 ROOT = Path(__file__).parent
 GOOGLE = "https://policies.google.com/privacy"
